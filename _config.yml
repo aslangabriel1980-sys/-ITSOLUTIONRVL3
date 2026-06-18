@@ -1,0 +1,55 @@
+# GitHub Pages Configuration for ITSOLUTIONRVL
+
+# Site settings
+title: ITSOLUTIONRVL - Professional IT Solutions
+description: Expert PC Software & Hardware Services - Professional IT solutions for businesses and individuals
+author: ITSOLUTIONRVL
+email: info@itsolutionrvl.com
+url: "" # Will be set automatically by GitHub Pages
+baseurl: "" # Leave empty for user/organization pages, or set to repo name for project pages
+
+# Social media
+social:
+  facebook: https://www.facebook.com/TechSolutionRvl
+  phone: +447597627153
+  whatsapp: https://wa.me/447597627153
+
+# SEO settings
+lang: en
+timezone: Europe/London
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude from processing
+exclude:
+  - README.md
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+# Include files
+include:
+  - _config.yml
+
+# Sass/SCSS settings (if needed in future)
+sass:
+  style: compressed
+
+# Collections (for future expansion)
+collections_dir: collections
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      author: ITSOLUTIONRVL
+
+# Made with Bob
